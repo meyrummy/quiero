@@ -139,15 +139,17 @@
 
 ### Экраны
 
-| Файл | Страница | Адрес |
-|---|---|---|
-| 01-home.png | Главная | `/` |
-| 02-catalog.png | Каталог | `/catalog` |
-| 03-product.png | Карточка товара | `/catalog/:id` |
-| 04-checkout.png | Оформление заказа | `/checkout` |
-| 05-admin-orders.png | Админ: заказы | `/admin/orders` |
-| 06-my-orders.png | Мои заказы | `/account/orders` |
-| 07-login.png | Вход | `/login` |
+| Страница | Адрес | Экран (docs/screens) | Каркас (docs/wireframes) |
+|---|---|---|---|
+| Главная | `/` | 01-home.png | 01-home.png |
+| Каталог | `/catalog` | 02-catalog.png | 02-catalog.png |
+| Карточка товара | `/catalog/:id` | 03-product.png | 03-product.png |
+| Оформление заказа | `/checkout` | 04-checkout.png | 04-checkout.png |
+| Админ: заказы | `/admin/orders` | 05-admin-orders.png | 05-admin-orders.png |
+| Мои заказы | `/account/orders` | 06-my-orders.png | 06-my-orders.png |
+| Регистрация | `/register` | 07-register.png | 07-register.png |
+| Вход | `/login` | 08-login.png | 08-login.png |
+| Индивидуальный торт | `/custom-cake` | нет (только каркас) | 09-custom-cake.png |
 
 ---
 
